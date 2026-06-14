@@ -478,7 +478,7 @@ function App() {
             </div>
           </section>
 
-          {/* 4. CONTACT & FOOTER */}
+         
           <section id="contact" className="contact-section py-5">
             <div className="container py-5">
               <div className="contact-layout">
@@ -515,7 +515,6 @@ function App() {
                   </div>
                 </div>
 
-                {/* Contact Form Block */}
                 <div>
                   <form onSubmit={handleFormSubmit} className="contact-form">
                     {formSubmitted ? (
@@ -569,7 +568,6 @@ function App() {
                 </div>
               </div>
 
-              {/* Footer Bottom */}
               <div className="footer-bot">
                 <div>
                   <p className="mb-0">© 2026 Sreelal Sreenivasan. All rights reserved.</p>
@@ -594,7 +592,7 @@ function App() {
         </div>
       </div>
 
-      {/* 5. DYNAMIC VIDEO MODAL PLAYER */}
+
       <div className={`video-modal-overlay ${modalActive ? 'active' : ''}`} onClick={closeVideoModal}>
         <div className="video-modal-container" onClick={(e) => e.stopPropagation()}>
           <button className="video-modal-close" onClick={closeVideoModal}>✕</button>
